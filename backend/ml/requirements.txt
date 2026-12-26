@@ -1,0 +1,8 @@
+# Only for training. The application itself needs just onnxruntime and opencv.
+tensorflow-cpu==2.22.1
+tf2onnx==1.18.0
+onnx==1.24.0
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pandas==3.1.2
+scikit-learn==1.10.0

@@ -1,0 +1,6 @@
+-r requirements.txt
+cryptography==51.0.1
+httpx==0.29.0
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8

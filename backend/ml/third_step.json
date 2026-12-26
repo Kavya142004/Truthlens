@@ -1,0 +1,32 @@
+{
+ "swapped": {
+  "pictures": 779,
+  "likely_fake": 0.8485,
+  "likely_real": 0.0128,
+  "more_than_half": 0.9422
+ },
+ "swapped_real": {
+  "pictures": 842,
+  "likely_fake": 0.0238,
+  "likely_real": 0.595,
+  "more_than_half": 0.1152
+ },
+ "generated": {
+  "pictures": 178,
+  "likely_fake": 0.9326,
+  "likely_real": 0.0,
+  "more_than_half": 1.0
+ },
+ "edited": {
+  "pictures": 139,
+  "likely_fake": 0.3094,
+  "likely_real": 0.0,
+  "more_than_half": 0.777
+ },
+ "portraits_real": {
+  "pictures": 164,
+  "likely_fake": 0.0671,
+  "likely_real": 0.2622,
+  "more_than_half": 0.3354
+ }
+}
